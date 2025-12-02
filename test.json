@@ -1,0 +1,13 @@
+{
+"name": "JSON Refine",
+"version": "1.0.0",
+"author": "Developer",
+"features": ["formatting", "compression", "validation", "syntax highlighting"],
+"settings": {
+"indent": 4,
+"use_tabs": false,
+"sort_keys": true
+},
+"is_active": true,
+"last_updated": null
+}
