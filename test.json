@@ -1,0 +1,12 @@
+{
+  "name": "JSON Formatter",
+  "version": "1.0.0",
+  "description": "A C++ JSON formatting and validation tool",
+  "features": [
+    "Recursive descent parsing",
+    "Pretty formatting",
+    "Compression",
+    "Syntax checking",
+    "Terminal syntax highlighting"
+  ]
+}
